@@ -1,0 +1,20 @@
+import sys
+print("Hello world from python")
+print(sys.version)
+
+#printing all variables
+College='jjcet'
+yr=3
+print(College,yr)
+
+# if condition
+attendence=72
+if attendence>=75:
+    print("You can write the exam")
+else:
+    print("Attendence is low,cannot write the exam")
+
+#list
+topic=['librry','exam','buspass']
+for i in topic:
+    print(i,end=' ')
